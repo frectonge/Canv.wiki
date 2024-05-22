@@ -6,7 +6,7 @@ Our platform features live real estate auctions, providing a dynamic and engagin
 
  # Actors/Roles 
 
-##1. Buyers (Users)
+## 1. Buyers (Users)
 
 * Description: Individuals or entities looking to purchase real estate through auctions or direct sales on the CANV platform.
 
